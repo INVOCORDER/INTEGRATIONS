@@ -1,0 +1,35 @@
+{
+  "name": "@invocorder/integrations",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "invocorder-local-command": "bin/local-command.mjs",
+    "invocorder-mcp-stdio": "bin/mcp-stdio.mjs",
+    "invocorder-browser-events": "bin/browser-agent.mjs",
+    "invocorder-http-events": "bin/mcp-streamable-http.mjs",
+    "invocorder-ci": "bin/ci-runner.mjs",
+    "invocorder-ide": "bin/ide-wrapper.mjs",
+    "invocorder-verifrax-ingest": "bin/verifrax-ingestion.mjs"
+  },
+  "files": [
+    "bin",
+    "browser-agent",
+    "ci-runner",
+    "ide-wrapper",
+    "local-command",
+    "mcp-stdio",
+    "mcp-streamable-http",
+    "verifrax-ingestion",
+    "README.md",
+    "LICENSE",
+    "VERSION"
+  ],
+  "scripts": {
+    "test": "node scripts/smoke.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

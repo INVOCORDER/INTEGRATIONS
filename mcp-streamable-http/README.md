@@ -1,5 +1,9 @@
 # mcp-streamable-http
 
-Integration status: boundary placeholder.
+Status: runnable.
 
-This integration must become runnable before it can be represented as supported.
+This integration invokes the INVOCORDER executable boundary and emits
+machine-action evidence.
+
+It does not prove truth, safety, authorization, admissibility, or
+whole-stack completion.
