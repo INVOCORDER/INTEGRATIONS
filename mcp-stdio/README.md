@@ -1,9 +1,8 @@
-# mcp-stdio
 
-Status: runnable.
+# MCP Stdio
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-mcp-stdio session.jsonl
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Records an MCP stdio JSONL stream as hash-chained boundary facts.

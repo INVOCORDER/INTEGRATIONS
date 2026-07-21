@@ -1,9 +1,8 @@
-# local-command
 
-Status: runnable.
+# Local Command
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-local-command npm test
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Runs the command and produces a replay bundle plus a readable local evidence report.
