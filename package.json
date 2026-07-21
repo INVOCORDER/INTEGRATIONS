@@ -1,6 +1,6 @@
 {
   "name": "@invocorder/integrations",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": false,
   "type": "module",
   "license": "Apache-2.0",
@@ -24,12 +24,17 @@
     "verifrax-ingestion",
     "README.md",
     "LICENSE",
-    "VERSION"
+    "VERSION",
+    "PRODUCT_ADAPTER_MAP.json"
   ],
   "scripts": {
     "test": "node scripts/smoke.mjs"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "description": "Runnable INVOCORDER adapters for commands, CI, IDEs, MCP, browser events, HTTP events, and evidence ingestion.",
+  "dependencies": {
+    "@invocorder/recorder": "^2.1.0"
   }
 }

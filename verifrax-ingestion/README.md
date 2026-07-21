@@ -1,9 +1,8 @@
-# verifrax-ingestion
 
-Status: runnable.
+# Evidence Ingestion
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-verifrax-ingest replay-bundle.json
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Verifies the replay bundle before emitting the bounded ingestion handoff.

@@ -1,9 +1,8 @@
-# ci-runner
 
-Status: runnable.
+# CI Runner
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-ci npm test
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Runs the CI command and records the process boundary, output limits, exit facts, file effects, omissions, and bundle integrity.

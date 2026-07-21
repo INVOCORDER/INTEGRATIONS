@@ -1,9 +1,8 @@
-# browser-agent
 
-Status: runnable.
+# Browser Events
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-browser-events browser-events.jsonl
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Records browser navigation and automation boundary frames from JSONL.

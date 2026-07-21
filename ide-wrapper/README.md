@@ -1,9 +1,8 @@
-# ide-wrapper
 
-Status: runnable.
+# IDE Wrapper
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-ide npm test
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Wraps an IDE-launched command in the same local evidence boundary used by the core INVOCORDER product.

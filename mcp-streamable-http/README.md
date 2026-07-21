@@ -1,9 +1,8 @@
-# mcp-streamable-http
 
-Status: runnable.
+# HTTP Events
 
-This integration invokes the INVOCORDER executable boundary and emits
-machine-action evidence.
+```bash
+npx invocorder-http-events http-events.jsonl
+```
 
-It does not prove truth, safety, authorization, admissibility, or
-whole-stack completion.
+Records HTTP request, response, effect, and omission frames from JSONL.

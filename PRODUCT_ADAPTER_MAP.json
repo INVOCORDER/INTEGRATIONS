@@ -1,0 +1,68 @@
+{
+"object_type": "INVOCORDER_PRODUCT_ADAPTER_MAP",
+"schema_version": "0.2.0",
+"package": "@invocorder/integrations",
+"primary_adapter": {
+"name": "local-command",
+"command": "invocorder-local-command npm test",
+"result": "a replay bundle and readable local report"
+},
+"adapters": [
+{
+"name": "local-command",
+"bin": "invocorder-local-command",
+"input": "command and arguments",
+"boundary_kind": "process",
+"readable_report": true
+},
+{
+"name": "ci-runner",
+"bin": "invocorder-ci",
+"input": "CI command and arguments",
+"boundary_kind": "process",
+"readable_report": true
+},
+{
+"name": "ide-wrapper",
+"bin": "invocorder-ide",
+"input": "IDE-launched command and arguments",
+"boundary_kind": "process",
+"readable_report": true
+},
+{
+"name": "mcp-stdio",
+"bin": "invocorder-mcp-stdio",
+"input": "MCP JSONL session",
+"boundary_kind": "mcp",
+"readable_report": false
+},
+{
+"name": "browser-agent",
+"bin": "invocorder-browser-events",
+"input": "browser-event JSONL",
+"boundary_kind": "browser",
+"readable_report": false
+},
+{
+"name": "mcp-streamable-http",
+"bin": "invocorder-http-events",
+"input": "HTTP-event JSONL",
+"boundary_kind": "http",
+"readable_report": false
+},
+{
+"name": "verifrax-ingestion",
+"bin": "invocorder-verifrax-ingest",
+"input": "replay-bundle.json",
+"boundary_kind": "verification-handoff",
+"readable_report": false
+}
+],
+"non_claims": {
+"proves_truth": false,
+"proves_safety": false,
+"proves_authorization": false,
+"proves_admissibility": false,
+"proves_external_reality": false
+}
+}
